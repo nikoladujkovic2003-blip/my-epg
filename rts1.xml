@@ -1,7 +1,303 @@
-<?xml version="1.0" encoding="UTF-8" ?>
-<tv generator-info-name="Custom EPG" generator-info-url="https://github.com/nikoladujkovic2003-blip/my-epg">
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="RTS1 Daily Merger">
   <channel id="RTS1.ba">
     <display-name>RTS 1.ba</display-name>
-    <icon src="https://raw.githubusercontent.com/nikoladujkovic2003-blip/my-epg/main/rts%201.png"/>
+    <icon src="https://raw.githubusercontent.com/nikoladujkovic2003-blip/my-epg/main/rts%201.png" />
   </channel>
+  <programme start="20261212225500 +0000" stop="20261212232000 +0000" channel="RTS1.ba">
+    <title>Dnevnik 3</title>
+    <desc>Budite u toku sa najvažnijim i najaktuelnijim vestima iz naše zemlje i sveta uz informativni program Radio-televizije Srbije.</desc>
+  </programme>
+  <programme start="20261212232000 +0000" stop="20261213010200 +0000" channel="RTS1.ba">
+    <title>Bora pod okupacijom</title>
+    <desc>Televizijski film Bora pod okupacijom bavi se manje poznatim detaljima iz života slavnog srpskog romansijera i dramatičara Borisava Stankovića za vreme austrougarske okupacije 1916-1918. godine. Pošto se vratio iz internacije, iz Dervente u Beograd, Borisav Stanković na poziv hrvatskog književnika Milana Ogrizovića urednika Beogradskih novina pristaje da piše za literarni podlistak tih okupacijskih novina kao i mnogi drugi ugledni srpski intelektualci. Ali za razliku od njih, Bora Stanković će posle rata skupo platiti ovu svoju kolaboraciju. Mada mu nikada nije suđeno zbog pisanja za Beogradske novine ovaj pisac tamnih vilajeta ljudske duše nosiće na svojim plećima mučni teret moralne osude javnosti zbog te saradnje sve do svoje smrti 1927. godine. Ova osuda išla je toliko daleko da je odrednica s njegovim imenom bilo izostavljena iz Prve Srpsko-hrvatsko-slovenačke enciklopedije koju je pripremio S. Stanojević.</desc>
+  </programme>
+  <programme start="20261213010200 +0000" stop="20261213013000 +0000" channel="RTS1.ba">
+    <title>Dunav – jedna reka, hiljadu priča</title>
+    <desc>U prvoj sezoni serijala Dunav – jedna reka, hiljadu priča započinjemo televizijsko putovanje duž Dunava kroz Srbiju – od mirne vojvođanske ravnice do Beograda, grada na ušću dve velike reke. Priče počinju da se nižu tamo gde Dunav stvara jedno od najvrednijih prirodnih područja Evrope, poznato i kao Evropski Amazon. Od Bajskog kanala i Bezdanske prevodnice, preko Bačkog Monoštora i tajanstvene priče o Bodrogu, put nas vodi do Apatina, Specijalnog rezervata prirode Karađorđevo i srednjovekovne tvrđave Bač. U Bačkoj Palanci treniramo sa kajakašima na Tikvari, prelazimo Dunav skelom do Neština i otkrivamo priče koje spajaju dve obale i dve države. U Čelarevu nas Muzej pivarstva uvodi u priču o Lazaru Dunđerskom, dok u Futogu istražujemo tradiciju čuvenog futoškog kupusa. Na reci smo sa veslačima u Novom Sadu, zavirujemo u podzemne galerije Petrovaradinske tvrđave, tragamo za rimskim blagom i dragocenim predmetima iz prošlosti, istražujemo Maticu srpsku – jednu od najvažnijih ustanova srpske kulture. Put nastavljamo kroz Sremske Karlovce, Frušku goru, Kovilj i Koviljsko-petrovaradinski rit, sve do Slankamena. Preko najdužeg mosta na Dunavu u Evropi stižemo do Beograda, gde nas reka uvodi u sasvim drugačiji svet – među skrivene lagume Kalemegdana, Veliko ratno ostrvo, Muzej Nikole Tesle i manje poznate priče našeg glavnog grada.</desc>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213015500 +0000" channel="RTS1.ba">
+    <title>Dnevnik 2</title>
+    <desc>Centralna informativna emisija Radio-televizije Srbije, Dnevnik 2, svakog dana u 19.30 časova donosi najvažnije i najaktuelnije vesti iz zemlje i sveta. Kroz objektivne izveštaje, analize i uključenja sa terena, prepoznatljiv voditeljski tim gledaocima pruža kompletan pregled političkih, ekonomskih i društvenih događaja dana. Kao najgledaniji informativni program sa višedecenijskom tradicijom, Dnevnik 2 ostaje ključni izvor proverenih informacija i prvi izbor miliona građana širom Srbije.</desc>
+  </programme>
+  <programme start="20261213015500 +0000" stop="20261213022500 +0000" channel="RTS1.ba">
+    <title>Rodoslavci</title>
+    <desc>Rodoslavci su oni dobri, vredni, hrabri, plemeniti, mudri, svom rodu posvećeni ljudi, koje smo slučajno, ili namerno zaboravili. Njihovo delo utemeljeno u poštenoj nameri, nastalo je iz dubokog uverenja. Ljudi , čije sudbine prati serijal Rodoslavci, najčešće su izvan glavne pozornice, ali nikako bez uticaja na nju. Ravnodušnost prema njihovim sudbinama, bila bi nepravda, a neznanje o njihovom delu, sužava naš kulturni vidokrug. Uz to, rodoslavci su uzori koji vraćaju veru i učvršćuju stavove, pomažu da se uzdignemo, shvatimo ko smo i šta nam je činiti.</desc>
+  </programme>
+  <programme start="20261213022500 +0000" stop="20261213030900 +0000" channel="RTS1.ba">
+    <title>Muzika Sergeja Ivanoviča Tanjejeva</title>
+    <desc>Hor RTS-a izvodi kompoziciju Sergeja Ivanovića Tanjejeva, majstora kontrapunkta i jednog od najznačajnijih predstavnika ruske horalne tradicije s kraja 19. i početka 20. veka.</desc>
+  </programme>
+  <programme start="20261213030900 +0000" stop="20261213044300 +0000" channel="RTS1.ba">
+    <title>Slepi putnik na brodu ludaka</title>
+    <desc>Tema ovog filma je poslednji period života znamenitog srpskog pripovedača Petra Kočića, u duševnoj bolnici na Guberevcu, u okupiranom Beogradu 1916. godine. Scenario donosi depresivnu sliku Beograda pod okupacijom, u kojoj, na tragikomičan način, životi lekara, osoblja i pacijenata u ludnici na Guberevcu grade metaforu o životu na slobodi i slobodnoj teritoriji. Dok svuda okolo vlada okupacijski teror, smrt i razaranje materijalnih vrednosti, dotle u ovoj svojevrsnoj i apsurdnoj oazi mira, na ovom brodu ludaka, vlada duboko razumevanje, poštovanje i briga za bližnje.</desc>
+  </programme>
+  <programme start="20261213044300 +0000" stop="20261213045500 +0000" channel="RTS1.ba">
+    <title>Verski kalendar</title>
+    <desc>Desetominutna emisija Verski kalendar emituje se svakodnevno. Na moderan način, vizuelnim i narativnim prikazivanjem svetih ljudi i događaja koje Crkve i verske zajednice u Srbiji proslavljaju, prikazuje njihova verska učenja, duhovnu i materijalnu kulturu i moralna načela koja neguju.</desc>
+  </programme>
+  <programme start="20261213045500 +0000" stop="20261213070000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="RTS1.ba">
+    <title>Jutarnji dnevnik</title>
+    <desc>Vesti iz zemlje i sveta u okviru jutarnjeg programa RTS produkcije.</desc>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213080000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213091300 +0000" channel="RTS1.ba">
+    <title>Prokleta avlija</title>
+    <desc>Poznato prozno delo opisuje zbivanja i ljudske sudbine u zatvoru kraj Stambola. Andrić uočava niz zanimljivih i potresnih detalja od kojih su načinjeni ljudski životi u Prokletoj avliji. Drugim rečima, zatvor je osobeni mikrokosmos u kojem deluju iracionalne sile koje upravljaju ljudskim životima. Iz obilja pitoresknih likova izdvaja se Ćamil, mladi zanesenjak koji, proučavajući istoriju, nalazi sličnost izmedu Džem _ sultana i nekih drugih likova i događaja iz prošlosti. Međutim, Ćamilova preduzetnost i bavljenje istorijom izazivaju podozrenje kod mesnih vlasti...</desc>
+  </programme>
+  <programme start="20261213091300 +0000" stop="20261213100600 +0000" channel="RTS1.ba">
+    <title>Simfonijski orkestar RTS</title>
+    <desc>Prva veća instrumentalna formacija koja je svirala na talasima Radio Beograda bila je grupa od 12 muzičara koja je, 1929. godine, ponela ime Radio orkestar. On je nastavio da postoji (i izvodi dela klasične literature lakšeg, zabavnog sadržaja) i nakon što je, 1937. godine, osnovan Veliki simfonijski orkestar.</desc>
+  </programme>
+  <programme start="20261213100600 +0000" stop="20261213110000 +0000" channel="RTS1.ba">
+    <title>Znanje imanje</title>
+    <desc>Hrana treba da bude sveža,ukusna,proizvedena u lokalu na kome je I nastala a proizvodnja ne bi trebalo da zagađuje okolinu,iscpljije zemljište niti da ugrožava zdravlje ljudi,biljaka I životinja.O takvoj poštenoj I dobroj hrani svima dostupnoj u ovoj emisiji Znanja imanja govore: Milica Kovačević,predsednica udruženja Slou fud Trebinje-o jedinstvenoj stazi meda sira I vina na hercegovačkom kršu koja je u ponudi od sledeće godine I na sajtu Nešnal đžiografik. Nenad Vukoje prerađivač iz Bileće,dnevno u Mlekari preradi 100.000 litara mleka a u svet šalje čuveni kajmak I sir iz mjeha. Mihajlo Marić jedan od čuvara I proizvodjača graha poljaka koji nastaje samo na ovim prostorima I koji je uvrsten u Svetsku riznicu ukusa. Stevo Bojanić,vinogradar I vinar iz okoline Trebinja-zašto je žilavka I njeno grožđe daju samo na ovom prostoru sveža I suva bela vina. Duško I Branka Đžakula iz okoline Sombora-kako je zbog jednog rodjendanskog poklona nastala farma magaraca.</desc>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213112500 +0000" channel="RTS1.ba">
+    <title>Dnevnik 1</title>
+    <desc>Pratite najgledaniji informativni program u zemlji i budite u toku sa svim najnovijim vestima.</desc>
+  </programme>
+  <programme start="20261213112500 +0000" stop="20261213120200 +0000" channel="RTS1.ba">
+    <title>Kultura Srba u Hrvatskoj</title>
+    <desc>Andrić kaže da je čovek dužan svome zavičaju. Mislim da je ova misao bila suštinska za odluku da krenem u avanturu snimanja jedne ovakve putopisne emisije. Zavičaj u mom slučaju podrazumeva dva odredišta: Inđiju, u kojoj sam rođen, i Dalmaciju, tačnije selo Polača kod Knina, poreklo mojih roditelja, gde sam provodio još od najranijeg detinjstva jedan deo godine, uglavnom svaki letnji rapust. Ta dvojnost, Dalmacije i Srema, verujem da je u najdubljem sloju (ne)svesnog dela mene. Kao dva snažna kontrasta u meni su zauvek ostali utisnuti zimski pejzaži ravnice Srema i vreline kamena Dalmacije. I mada skoro trideset godina nisam bio u tim krajevima, mnogi mirisi, zvuci, slike... i dalje su ostali živi kao da je sve to bilo juče, tako da snimati ovu dokumentarnu emisiju bio je vrlo poseban rediteljski izazov _ ne samo zato što nešto slično do sada nisam radio, _ već pre svega jer je to bila i svojevrsna potraga za izgubljenim vremenom, iznova otkrivanje i prepoznavanje jednog dela svoga detinjstva i odrastanja. Istovremeno, pored toga što sam saznao nešto više o sebi i svom poreklu, otkrio sam i mnogo toga što nisam znao o duhovnom nasleđu koje su vekovima mnoge generacije ostavile na tom prostoru. U tom smislu čini mi se da su tri epizode o kulturi dalmatinskih Srba neobičan spoj ličnog i opšteg. Kada to kažem mislim na onu vrstu prožimanja u kojem svaka mala istorija na neki način ima i svoj odraz u velikoj istoriji. Verovatno zbog toga sada tu svoju malu ličnu priču vidim drugačije, kao jedan kamen više duboko usađen u ogromni mozaik Dalmacije. U prvoj epizodi moj sagovornik je njegova svetost Patrijarh srpski Porfirije koji je kao mitropolit zagrebačko-ljubljanski mnogo godina proveo u Hrvatskoj i ima veliko znanje o našoj kulturi u tim krajevima. Na ovaj uzbudljiv put zatim krećemo iz Polače, sela iz okoline Knina u kojem su rođeni moji roditelji i vodim vas na sva značajna mesta koja svedoče o bogatoj kulturi ovih krajeva, sve do Manastira Krka gde srećem zanimljive sagovornike i upoznajem se sa vekovnim svedočanstvima o istoriji i kulturi u ovim krajevima.</desc>
+  </programme>
+  <programme start="20261213120200 +0000" stop="20261213125700 +0000" channel="RTS1.ba">
+    <title>Prvi put sa ocem na jutrenje</title>
+    <desc>Ugledni trgovac Mitar postaje zavistan od kocke, i postepeno gubi svoje bogatstvo. Ključni momenat je veče dok se kockao sa društvom u svojoj kući, naizmenično gubeći i dobijajući, neslušajući molbe supruge da prekine, da bi do jutra izgubio sav svoj imetak. Nakon što je društvo otišlo, on pukušava da digne ruku na sebe, ali ga u tome sprečava njegova supruga, govoreći mu da je on hranitelj porodice, da je još mlad i sposoban da povrati sve što je izgubio. Na Mitra deluju reči ljubavi i utehe njegove supruge, i on skupa sa malim sinom odlazi u crkvu da se pomoli i započne život ispočetka.</desc>
+  </programme>
+  <programme start="20261213125700 +0000" stop="20261213134300 +0000" channel="RTS1.ba">
+    <title>SAT</title>
+    <desc>Ekipe emisije SAT ove nedelje putuju na dve strane sveta. U Ujedinjenim Arapskim Emiratima imali su priliku da upoznaju kineski brend jangvang, uz denzu još jedan brend pod kapom BYD-a, za koji kažu da osvaja svet luksuza i supersportskih automobila. Tako su prisustvovali postavljanju svetskog rekorda u brzini za serijske automobile odnosno lansiranju modela U9 ekstrim. Bili su svedoci vožnje putem od 503 km/h. Istovremeno otkrili su superluksuznu limuzinu altior koja direktno napada najprestižnije evropske brendove. Sa druge strane planete bili su gosti korejskog Hjundaija, gde su na svetskoj premijeri upoznali novi tuson, automobil koji će u Evropu zvanično stići tek za nekoliko meseci. Na putevima Južne Koreje detaljno su testirali novi model i donose vam prve utiske. Mada, možda najvažnija vest ove godine je da je Mladen Alvirović prvi novinar iz Srbije koji je postao punopravni član prestižnog žirija Evropskog automobila godine takozvanog COTY-a. U razgovoru sa predsednikom ove organizacije čućete šta ovaj izbor znači, ko su ljudi koji čine žiri i zašto ga se proizvođači automobila toliko pribojavaju.</desc>
+  </programme>
+  <programme start="20261213134300 +0000" stop="20261213140000 +0000" channel="RTS1.ba">
+    <title>Gastronomad</title>
+    <desc>Gastronomad nastavlja gastronomsko putovanje kroz Zapadnu Makedoniju i vodi vas u Kozani, grad bogate istorije, tradicije i jedinstvenih ukusa! Ovoga puta otkrivamo tajne jednog od najskupljih i najdragocenijih začina na svetu – šafrana, poznatog i kao crveno zlato. Posetićemo proizvođače čuvenog šafrana iz Kozanija, saznati kako se uzgaja, bere i obrađuje, ali i zašto je ovaj začin toliko cenjen širom sveta. Upoznaćemo i kulturno nasleđe ovog kraja, zaviriti u čuvenu istorijsku biblioteku i uživati u prelepim prizorima jezera Polifitos i impresivnog mosta kod Servije. A po povratku u naš studio pripremićemo prasorizo, tradicionalno grčko jelo od pirinča i praziluka, koje ćemo obogatiti upravo šafranom iz Kozanija. Očekuju vas fascinantne priče, predivni predeli, zanimljivi ljudi i ukusi koji otkrivaju jedno sasvim drugačije lice Grčke. Prijatno gledanje!</desc>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213141000 +0000" channel="RTS1.ba">
+    <title>Vesti</title>
+    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
+  </programme>
+  <programme start="20261213141000 +0000" stop="20261213160000 +0000" channel="RTS1.ba">
+    <title>Virdžina</title>
+    <desc>Radnja filma se odvija krajem 19. veka, u jednom zabitnom selu Kninske krajine. Porodice bez muškog potomstva smatrane su ukletim i osuđenim na propast. Da bi se spasle prokletstva, te porodice su jedno od ženske dece proglašavale virdžinom, tj. muškarcem, skrivajući istinu kao porodičnu tajnu. Film prati priču jedne takve porodice. Tako i Timotije, poglavar svoje porodice, odluči da njegova najmlađa kći postane virdžina sa imenom Stevan. Devojčica raste kao dečak, od prvih koraka navikavana da poništi sve žensko u sebi. Ali kad uđe u devojaštvo zaljubi se u mladića...</desc>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213165200 +0000" channel="RTS1.ba">
+    <title>Branilac</title>
+    <desc>Prisoj, Hercegovina, 1975. Kada je Ivanka pošla za Dražena sa kojim je živela u iskrenoj ljubavi, nije ni sumnjala da će pored svekrve morati da trpi i zaovu Vinku koja je često odlazeći od svog muža, utočište nalazila kod majke i brata. Vinka je bila teške naravi. Posebno je bila okrutna prema Ivanki. Tukla je, maltretirala i omalovažavala. Jednog dana Vinka se nije vratila kući. Njeno telo pronađeno je na proplanku iznad sela. Za ubistvo je optužena Ivanka a slučaj preuzima advokat Josip Muselimović.</desc>
+  </programme>
+  <programme start="20261213165200 +0000" stop="20261213173100 +0000" channel="RTS1.ba">
+    <title>Jedan istorijski trenutak</title>
+    <desc>Idući kroz Beograd svakodnevno prolazimo pored brojnih spomenika kulture o kojima nemamo dovoljno znanja, ili smo ih zbog užurbanog načina života i brzog protoka informacija potisnuli u zaborav. Cilj ovog dokumentarnog serijala je da osvežava sećanja na jedan po jedan istorijski trenutak iz naše prošlosti, kaže urednica Ranka Jakšić. Istoričar Vukašin Janjić, u ulozi naratora, vodi nas kroz Beograd predstavljajući istorijske ličnosti, znamenitosti ili lokalitete vezane za određene istorijske događaje. Kalemegdan, omiljeno mesto Beograđana i turista čuva posebne tajne. Mnogi vole da sede na klupi i da sa vrha Kalemegdana uživaju u pogledu, a ne znaju se ispod njih, u samom brdu, nalazi pravi vojni bunker. U prvoj epizodi ove serije Vukašin nas vodi baš na ovo interesantno mesto, najmlađi objekat na Kalemegdanu i poručuje: Vreme je za jedan istorijski trenutak.</desc>
+  </programme>
+  <programme start="20261213173100 +0000" stop="20261213180500 +0000" channel="RTS1.ba">
+    <title>Sasvim prirodno</title>
+    <desc>Sasvim Prirodno je dokumentarno putopisni serijal o prirodi, životinjama i ljudima koji žive sa prirodom. Naš tim putuje Srbijom, Crnom Gorom, Balkanom i svetom. Bili smo na Islandu, Grenlandu, Svalbardu, u Sibiru, Laponiji, Norveškoj, Tadžikistanu, Kirgistanu, Kolskom poluostrvu, itd. Cilj nam je da kameru odnesemo na mesta na kojima je retko ili nikada pre bila, da damo glas onima koji se retko čuju, da zabeležimo predele koji se retko viđaju, ali pre svega da ispričamo priče o načinima života koji su u skladu sa prirodom. Kroz tradiciju i kulturu naroda najbolje se vidi neraskidiva veza između čoveka i sredine u kojoj živi. Naše priče su dokumentovane da vas podsećaju na tu vezu i da vam ne dozvole da se od prirode otuđite.</desc>
+  </programme>
+  <programme start="20261213180500 +0000" stop="20261213183000 +0000" channel="RTS1.ba">
+    <title>Slagalica</title>
+    <desc>TV Slagalica je kviz sa najdužom tradicijom na Balkanu i jedna od najgledanijih televizijskih emisija u Srbiji.</desc>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213190500 +0000" channel="RTS1.ba">
+    <title>Dnevnik 2</title>
+    <desc>Centralna informativna emisija Radio-televizije Srbije, Dnevnik 2, svakog dana u 19.30 časova donosi najvažnije i najaktuelnije vesti iz zemlje i sveta. Kroz objektivne izveštaje, analize i uključenja sa terena, prepoznatljiv voditeljski tim gledaocima pruža kompletan pregled političkih, ekonomskih i društvenih događaja dana. Kao najgledaniji informativni program sa višedecenijskom tradicijom, Dnevnik 2 ostaje ključni izvor proverenih informacija i prvi izbor miliona građana širom Srbije.</desc>
+  </programme>
+  <programme start="20261213190500 +0000" stop="20261213210300 +0000" channel="RTS1.ba">
+    <title>Led</title>
+    <desc>Smešten u sedamdesete godine prošlog stoleća, film Led prati priču seljaka Milivoja koji živi sa majkom, bakom i dedom. Tragična pogibija Milivojevog oca, deset godina ranije, kad je Milivoje bio dečak ga razdire i proganja. Prikrivena ljubav njegove majke prema gastarbajteru Miroslavu pojačava dramatiku i neizvesnost njegovog prevrtanja po prošlosti: kako je njegov otac izgubio život? U vrtlogu sopstvenih trauma, borbi i nedostatka samopouzdanja, nakratko uživa u lepoti i radosti iznenadne ljubavne avanture, kada mu u kuću dolazi devojka iz drugog sveta, slobodnog shvatanja života. Život pun drame, tuge i neizvesnosti Milivoja tera da pretura po svojoj prošlosti i pokuša uticati na daljnji tok svog teškog života. </desc>
+  </programme>
+  <programme start="20261213210300 +0000" stop="20261213212300 +0000" channel="RTS1.ba">
+    <title>Dnevnik 3</title>
+    <desc>Budite u toku sa najvažnijim i najaktuelnijim vestima iz naše zemlje i sveta uz informativni program Radio-televizije Srbije.</desc>
+  </programme>
+  <programme start="20261213212300 +0000" stop="20261213220800 +0000" channel="RTS1.ba">
+    <title>Jeloustoun</title>
+    <desc>Serija prati život Džona Datona, koga tumači oskarovac Kevin Kostner, koji mora da se bori sa spoljnim i unutrašnjim pretnjama kako bi zaštitio svoju porodicu, ranč i imanje. Smeštena u divlje prostranstvo Montane, serija istražuje složene moralne dileme, borbe za opstanak i porodične sukobe u modernom zapadnom okruženju. Sa prelepim pejzažima i napetim zapletima, Jeloustoun nudi priču o ljubavi, lojalnosti, moći i borbi za očuvanje tradicije. Kevin Kostner nije samo glumac u seriji, već i jedan od producenata. Njegovo bogato iskustvo u filmskoj industriji, uključujući režiju i produkciju, pomoglo je da Jeloustoun bude verodostojan i autentičan prikaz života na ranču. Serija je dobila silne nagrade, a među njima i Zlatni globus za najbolju televizijsku seriju (drama) 2021. godine, dok je Kevin Kostner je osvojio nagradu za Najboljeg glumca u dramskoj televizijskoj seriji, iste godine godine. Nekoliko puta je bila nominovana za nagradu Emi.</desc>
+  </programme>
+  <programme start="20261213220800 +0000" stop="20261213232300 +0000" channel="RTS1.ba">
+    <title>Britanski gambit</title>
+    <desc>Britanski gambit je TV drama snimljena 1998. godine. Režirao ju je Vladimir Momčilović, a scenario je napisao Božidar Zečević. Dva prijatelja, bivši ratni suparnici, sreću se u jednom londonskom klubu u osvit raspada SFRJ, o čemu imaju različita mišljenja i gledišta. Tokom partije šaha, na površinu isplivava vojnička sujeta i ponovo se postavljaju istorijsko-politička pitanja, na koja je jako teško odgovoriti.</desc>
+  </programme>
+  <programme start="20261213232300 +0000" stop="20261214000600 +0000" channel="RTS1.ba">
+    <title>SAT</title>
+    <desc>Svi koji traže aktuelnu i, pre svega, korisnu informaciju iz oblasti saobraćaja, automobilizma i turizma već punih 17 godina okupljeni su oko emisije SAT, emisije i za vozače i za pešake. Iako prepoznatljiva po svojim jedinstvenim predstavljanjima najnovijih automobila po sistemu hvalimo-zameramo, kao i brojnim praktičnim ispitivanjima svih vrsta proizvoda od kvaliteta goriva do pouzdanosti delova, emisija SAT je namenjena svima kojima je automobil zabava, ali i potreba pa su priče iz oblasti osiguranja, saveti za kupovinu, predlozi za održavanje i slične teme zapravo njen neizostavni deo. Istovremeno, emisija SAT poznata je i kao veliki borac za bezbednost saobraćaja i kao neizbežni partner na putovanjima naročito kroz čuvene patrole, originalne turističko-saobraćajne reportaže u stilu kilometar po kilometar. Naravno, ne treba zaboraviti ni rad na otkrivanju zaboravljenih turističkih bisera Srbije, besplatno pravno savetovalište, priče o privrednim temama, kamionima, autobusima i sve druge rubrike koje emisiju SAT čine zanimljivom za čitavu porodicu.</desc>
+  </programme>
+  <programme start="20261214000600 +0000" stop="20261214011900 +0000" channel="RTS1.ba">
+    <title>Prokleta avlija</title>
+    <desc>Poznato prozno delo opisuje zbivanja i ljudske sudbine u zatvoru kraj Stambola. Andrić uočava niz zanimljivih i potresnih detalja od kojih su načinjeni ljudski životi u Prokletoj avliji. Drugim rečima, zatvor je osobeni mikrokosmos u kojem deluju iracionalne sile koje upravljaju ljudskim životima. Iz obilja pitoresknih likova izdvaja se Ćamil, mladi zanesenjak koji, proučavajući istoriju, nalazi sličnost izmedu Džem _ sultana i nekih drugih likova i događaja iz prošlosti. Međutim, Ćamilova preduzetnost i bavljenje istorijom izazivaju podozrenje kod mesnih vlasti...</desc>
+  </programme>
+  <programme start="20261214011900 +0000" stop="20261214015400 +0000" channel="RTS1.ba">
+    <title>Dnevnik 2</title>
+    <desc>Centralna informativna emisija Radio-televizije Srbije, Dnevnik 2, svakog dana u 19.30 časova donosi najvažnije i najaktuelnije vesti iz zemlje i sveta. Kroz objektivne izveštaje, analize i uključenja sa terena, prepoznatljiv voditeljski tim gledaocima pruža kompletan pregled političkih, ekonomskih i društvenih događaja dana. Kao najgledaniji informativni program sa višedecenijskom tradicijom, Dnevnik 2 ostaje ključni izvor proverenih informacija i prvi izbor miliona građana širom Srbije.</desc>
+  </programme>
+  <programme start="20261214015400 +0000" stop="20261214023100 +0000" channel="RTS1.ba">
+    <title>Kultura Srba u Hrvatskoj</title>
+    <desc>Andrić kaže da je čovek dužan svome zavičaju. Mislim da je ova misao bila suštinska za odluku da krenem u avanturu snimanja jedne ovakve putopisne emisije. Zavičaj u mom slučaju podrazumeva dva odredišta: Inđiju, u kojoj sam rođen, i Dalmaciju, tačnije selo Polača kod Knina, poreklo mojih roditelja, gde sam provodio još od najranijeg detinjstva jedan deo godine, uglavnom svaki letnji rapust. Ta dvojnost, Dalmacije i Srema, verujem da je u najdubljem sloju (ne)svesnog dela mene. Kao dva snažna kontrasta u meni su zauvek ostali utisnuti zimski pejzaži ravnice Srema i vreline kamena Dalmacije. I mada skoro trideset godina nisam bio u tim krajevima, mnogi mirisi, zvuci, slike... i dalje su ostali živi kao da je sve to bilo juče, tako da snimati ovu dokumentarnu emisiju bio je vrlo poseban rediteljski izazov _ ne samo zato što nešto slično do sada nisam radio, _ već pre svega jer je to bila i svojevrsna potraga za izgubljenim vremenom, iznova otkrivanje i prepoznavanje jednog dela svoga detinjstva i odrastanja. Istovremeno, pored toga što sam saznao nešto više o sebi i svom poreklu, otkrio sam i mnogo toga što nisam znao o duhovnom nasleđu koje su vekovima mnoge generacije ostavile na tom prostoru. U tom smislu čini mi se da su tri epizode o kulturi dalmatinskih Srba neobičan spoj ličnog i opšteg. Kada to kažem mislim na onu vrstu prožimanja u kojem svaka mala istorija na neki način ima i svoj odraz u velikoj istoriji. Verovatno zbog toga sada tu svoju malu ličnu priču vidim drugačije, kao jedan kamen više duboko usađen u ogromni mozaik Dalmacije. U prvoj epizodi moj sagovornik je njegova svetost Patrijarh srpski Porfirije koji je kao mitropolit zagrebačko-ljubljanski mnogo godina proveo u Hrvatskoj i ima veliko znanje o našoj kulturi u tim krajevima. Na ovaj uzbudljiv put zatim krećemo iz Polače, sela iz okoline Knina u kojem su rođeni moji roditelji i vodim vas na sva značajna mesta koja svedoče o bogatoj kulturi ovih krajeva, sve do Manastira Krka gde srećem zanimljive sagovornike i upoznajem se sa vekovnim svedočanstvima o istoriji i kulturi u ovim krajevima.</desc>
+  </programme>
+  <programme start="20261214023100 +0000" stop="20261214030400 +0000" channel="RTS1.ba">
+    <title>Teofilovići - Golubac</title>
+    <desc>Početkom jula meseca ove godine Braća Teofilović su snimili petnaest muzičkih spotova u predivnom ambijentu Golubačke tvrđave, koji je u potpunom skladu sa njihovom a cappella interpretacijom starih pesama. Odabrane pesme za ovakav vid audio i vizuelnog zapisa su pesme, koje su retko izvodili na nastupima ali su svakako obeležile njihov jedinstveni muzički izraz: Preleteše ptice lastavice, Soko mi leti visoko, Melo melo Seburjanče, Marijo, ćero Marijo, Lino, mome Lino, Popoj mi slugo careva, U selo kavga golema, Aber dojde Donke i druge. Doživite ovo muzičko _ vizuelno saglasje u okviru našeg muzičkog programa pod nazivom Teofilovići _ Golubac.</desc>
+  </programme>
+  <programme start="20261214030400 +0000" stop="20261214035900 +0000" channel="RTS1.ba">
+    <title>Prvi put sa ocem na jutrenje</title>
+    <desc>Ugledni trgovac Mitar postaje zavistan od kocke, i postepeno gubi svoje bogatstvo. Ključni momenat je veče dok se kockao sa društvom u svojoj kući, naizmenično gubeći i dobijajući, neslušajući molbe supruge da prekine, da bi do jutra izgubio sav svoj imetak. Nakon što je društvo otišlo, on pukušava da digne ruku na sebe, ali ga u tome sprečava njegova supruga, govoreći mu da je on hranitelj porodice, da je još mlad i sposoban da povrati sve što je izgubio. Na Mitra deluju reči ljubavi i utehe njegove supruge, i on skupa sa malim sinom odlazi u crkvu da se pomoli i započne život ispočetka.</desc>
+  </programme>
+  <programme start="20261214035900 +0000" stop="20261214044300 +0000" channel="RTS1.ba">
+    <title>Jeloustoun</title>
+    <desc>Serija prati život Džona Datona, koga tumači oskarovac Kevin Kostner, koji mora da se bori sa spoljnim i unutrašnjim pretnjama kako bi zaštitio svoju porodicu, ranč i imanje. Smeštena u divlje prostranstvo Montane, serija istražuje složene moralne dileme, borbe za opstanak i porodične sukobe u modernom zapadnom okruženju. Sa prelepim pejzažima i napetim zapletima, Jeloustoun nudi priču o ljubavi, lojalnosti, moći i borbi za očuvanje tradicije. Kevin Kostner nije samo glumac u seriji, već i jedan od producenata. Njegovo bogato iskustvo u filmskoj industriji, uključujući režiju i produkciju, pomoglo je da Jeloustoun bude verodostojan i autentičan prikaz života na ranču. Serija je dobila silne nagrade, a među njima i Zlatni globus za najbolju televizijsku seriju (drama) 2021. godine, dok je Kevin Kostner je osvojio nagradu za Najboljeg glumca u dramskoj televizijskoj seriji, iste godine godine. Nekoliko puta je bila nominovana za nagradu Emi.</desc>
+  </programme>
+  <programme start="20261214044300 +0000" stop="20261214045500 +0000" channel="RTS1.ba">
+    <title>Verski kalendar</title>
+    <desc>Desetominutna emisija Verski kalendar emituje se svakodnevno. Na moderan način, vizuelnim i narativnim prikazivanjem svetih ljudi i događaja koje Crkve i verske zajednice u Srbiji proslavljaju, prikazuje njihova verska učenja, duhovnu i materijalnu kulturu i moralna načela koja neguju.</desc>
+  </programme>
+  <programme start="20261214045500 +0000" stop="20261214070000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
+  <programme start="20261214070000 +0000" stop="20261214073000 +0000" channel="RTS1.ba">
+    <title>Jutarnji dnevnik</title>
+    <desc>Vesti iz zemlje i sveta u okviru jutarnjeg programa RTS produkcije.</desc>
+  </programme>
+  <programme start="20261214073000 +0000" stop="20261214093000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
+  <programme start="20261214093000 +0000" stop="20261214110000 +0000" channel="RTS1.ba">
+    <title>Druga kafa</title>
+    <desc>Program Radio-televizije Srbije ove jeseni obogatiće nova dnevna emisija Druga kafa, koja pred gledaoce Prvog programa stiže 14. septembra, a emitovaće se radnim danima od 10.30 časova. Reč je o savremenom televizijskom formatu koji na jedinstven način spaja informativnost, opuštenu atmosferu i vrhunsku zabavu. Odmah nakon Jutarnjeg programa, Druga kafa će gledaocima ponuditi sadržajan nastavak prepodneva, uz korisne informacije, zanimljive priče i poruku da je svaki dan bolji kada ga započnete uz dobru kafu i još bolju atmosferu. Voditelji emisije su Milja Gogić i Milenko Krišan, a u studiju će im se pridružiti kuvar Mladen Arsić, koji će iz dana u dan pripremati raznovrsna jela _ od zdravih, laganih salata i obroka namenjenih savremenom načinu života, do egzotičnih specijaliteta iz različitih kuhinja sveta, ali i slatkih poslastica koje svi obožavaju. Recepti će biti jednostavni, primenjivi i prilagođeni svakom domu. Druga kafa obuhvatiće širok spektar tema _ od društvenih fenomena, ličnih finansija i ekonomije, do mode, zdravlja, kulture, muzike, filma i putovanja. Poseban akcenat biće na savremenim trendovima, pa će se emisija baviti i brigom o sebi, mentalnim i fizičkim blagostanjem, kao i negom lica i tela, uz redovno učešće dermatologa koji će gledaocima nuditi stručne savete i odgovarati na najčešće dileme o zdravoj koži i pravilnom negovanju. U okviru emisije izdvaja se i rubrika Naš heroj, u kojoj će biti predstavljeni izuzetni pojedinci koji su svojim radom i humanitarnim delovanjem ostavili dubok trag u lokalnoj zajednici, inspirišući druge na pozitivne promene. Gosti emisije biće brojni stručnjaci, poznate ličnosti i umetnici, koji će emisiji doneti dodatnu dinamiku i autentičnost.</desc>
+  </programme>
+  <programme start="20261214110000 +0000" stop="20261214113000 +0000" channel="RTS1.ba">
+    <title>Dnevnik 1</title>
+    <desc>Pratite najgledaniji informativni program u zemlji i budite u toku sa svim najnovijim vestima.</desc>
+  </programme>
+  <programme start="20261214113000 +0000" stop="20261214114700 +0000" channel="RTS1.ba">
+    <title>Sportski dnevnik</title>
+    <desc>Saznajte najvažnije informacije iz sveta sporta! Donosimo vam pregled rezultata, informacije o predstojećim takmičenjima, kao i aktuelnosti koje se tiču domaćih sportista. Naši novinari pripremili su priloge sa sportskih terena i intervjue sa sportistima, trenerima i stručnjacima.</desc>
+  </programme>
+  <programme start="20261214114700 +0000" stop="20261214120200 +0000" channel="RTS1.ba">
+    <title>Kulturni dnevnik</title>
+    <desc>Dopisnici i saradnici RTS-a javljaće se sa mesta najzanimljivijih domaćih i svetskih kulturnih događaja, dočekivati umetnike na aerodromu, razgovarati sa njima pre i posle nastupa. Kulturni dnevnik će se baviti i umetnošću življenja. Iskusan uređivački tim i mlade snage RTS-a vratiće kulturi mesto koje joj pripada.</desc>
+  </programme>
+  <programme start="20261214120200 +0000" stop="20261214130000 +0000" channel="RTS1.ba">
+    <title>Ko je šef</title>
+    <desc>50 poznatih lica u ulozi takmičara, 8 šefova, 180 recepata i jedna velika misterija Četvrta grupa takmičara: Marina Ćosić, Miloš Radovanović, Biljana Sečivanović, Frano Lasić, Ivan Zablaćanski Šefovi: Radomir Raša Vlačić, Zihad Etemi, Tamara Radosavljević, Aleksandra Milošević- Marko Pilčević, Miroslav Stefanović, Dimitrije Acevski i Milan Dragunović. Da li biste prepoznali šefa/kuvara samo na osnovu njegovog jela? A šta ako su pred vama tri vrhunska šefa – i svako od njih daće sve od sebe da vas ubede da su upravo oni pripremili večeru? Upravo to je izazov novog originalnog takmičarskog šou formata Ko je šef?, koji će se emitovati na RTS 1, petkom, subotom i nedeljom od 22h. Format na jedinstven način kombinuje kulinarski šou i igru detekcije. U svakih pet epizoda, pet poznatih ličnosti takmiči se u pokušaju da otkrije ko je od tri šefa zaista pripremio jela koja degustiraju. U svakoj epizodi: Tri šefa. Pet poznatih takmičara. Jedna večera. I pitanje čiji odgovor vredi 60.000 dinara. Pred takmičarima se nalaze tri vrhunska kuvara. Jedan je stvarno kuvao. Druga dvojica/dvoje imaju samo jedan zadatak – da ih ubede da su upravo oni odgovorni za ono što je na tanjiru. Posle svakog dela večere sledi istraga. Takmičari postavljaju pitanja, traže tragove, analiziraju odgovore i pokušavaju da svoje rivale navedu na pogrešan trag. Nakon prve dve faze istrage jedan šef ispada iz igre, a u finalnom krugu takmičari moraju da donesu konačnu odluku i odluče se za jednog od dva preostala šefa. Taj konačni izbor daje odgovor na glavno pitanje: KO JE ŠEF? U ovoj emisiji takmiče se i poznavanje hrane, istančanost čula, intuicija, kao i sposobnost da se prepozna istina. A gledalac kod kuće ima jednu veliku prednost – može da donese svoju odluku pre takmičara. U svakoj epizodi nagradni fond iznosi 60.000 dinara, i deli se ravnomerno medju takmičarima koji tačno odgovore na pitanje ko je šef. Onaj takmičar koji do kraja pete epizode u svojoj grupi, sakupi najviše novca osvaja direktan plasman u finale. kada će se sa još četiri pobednika iz drugih grupa takmičiti za glavnu nagradu. Posebnost formata je i humanitarni karakter završnice, kada osvojeni novac finalista odlazi u humanitarne svrhe. Voditelj i domaćin emisije je Stefan Popović.</desc>
+  </programme>
+  <programme start="20261214130000 +0000" stop="20261214140000 +0000" channel="RTS1.ba">
+    <title>Kuhinja moga kraja</title>
+    <desc>Sedam vrsnih domaćica i uspešnih dama iz različitih krajeva Srbije spremaju najbolje specijalitete, ugošćavaju jedna drugu, razmenjuju recepte i kroz druženje i zanimljive priče upoznaju nova mesta u Srbiji.</desc>
+  </programme>
+  <programme start="20261214140000 +0000" stop="20261214141000 +0000" channel="RTS1.ba">
+    <title>Vesti</title>
+    <desc>Najnovije vesti, analize i izveštaji sa lica mesta iz Srbije, Balkana i sveta. Budite u toku sa političkim, društvenim i poslovnim trendovima.</desc>
+  </programme>
+  <programme start="20261214141000 +0000" stop="20261214151000 +0000" channel="RTS1.ba">
+    <title>Ovo je Srbija</title>
+    <desc>Ovo je Srbija informativno-mozaična emisija Radio-televizije Srbije koja već decenijama donosi priče iz svih krajeva zemlje. Od ponedeljka do petka, iz RTS-ovih dopisništava širom Srbije, beležimo najvažnije događaje, ljude i priče koje čine našu svakodnevicu. Dodajemo nove slike i priče u višedecenijski RTS-ov album Srbije _ čuvamo tradiciju, ali idemo i u korak s vremenom. Sada, uz dobro poznato lice _ Zoranu Koršoš Nikolić, emisiji se pridružuju Bojana Marković i Stefan Mrvaljević, lica koja gledaoci RTS-a već dobro poznaju, kao i Marko Jeremić koji prvi put pozdravlja gledaoce kao novo lice na programima RTS-a. Marko Jeremić priključio se ekipi emisije Ovo je Srbija kao novo TV lice RTS-a, odabranog putem Javnog poziva. Marko je diplomirani politikolog za međunarodne odnose, a studirao je na Fakultetu političkih nauka Univerziteta u Beogradu. Tokom prethodne decenije izgradio je značajno iskustvo u kreiranju i vođenju društveno-političkog i informativnog televizijskog sadržaja.</desc>
+  </programme>
+  <programme start="20261214151000 +0000" stop="20261214160000 +0000" channel="RTS1.ba">
+    <title>Radio Mileva</title>
+    <desc>Tokom priprema za Jecinu i Leonovu svadbu, Mileva, Cveta i Marta odlučuju da pokrenu agenciju za ketering. Sve zvuči idealno dok se njih tri ne posvađaju oko toga ko će biti glavni, odnosno ko bolje kuva. Kako pripreme za venčanje sve više prete da razdvoje Jecu i Leona, Gavrilo se proglašava bračnim terapeutom.</desc>
+  </programme>
+  <programme start="20261214160000 +0000" stop="20261214162000 +0000" channel="RTS1.ba">
+    <title>Dnevnik RTV Vojvodine</title>
+    <desc>Iz dana u dan naše gledaoce na vreme obaveštavamo o važnim događajima iz svetske i domaće politike, ali i o činjenicama svakodnevnog života.</desc>
+  </programme>
+  <programme start="20261214162000 +0000" stop="20261214163600 +0000" channel="RTS1.ba">
+    <title>Gastronomad</title>
+    <desc>Priča jednog gastronomada započinje prelaskom granica za koji nisu potrebni ni pasoš, ni vize, kao ni mnogo novca. Priča o putovanju bez granica počela je pre 13 godina. U čast svih gastronomada, onih iza kamera i ispred, u čast svake namirnice koja ovaj život čini bogatim kakav jeste, u čast svih priča za stolom i gde god ima dobar zalogaj, krećemo sa Nikolom Vučkovićem na novo putovanje. Njegove uspomene oplemenjuju bojom, ukusom, mirisom, i zavodljivim šarmom kojim tka čarobni ćilim gastronomije. Nikola je jedan od najtalentovanijih kuvara Srbije. Na životno i gastronomsko putovanje krenuo je rano, kao student Visoke hotelijerske škole, iz daleke Aljaske. Zbog raznovrsnog divljeg sveta i čarobne prirode bio je spreman za avanturu zvanu kuhinja najsevernije drzave Amerike. U hotelu Meriot proglašen je za radnika meseca, a znanje je dopunjavao i u malom ribljem restoranu, u koji su svakog jutra stizale kraljevske krabe, gambori i sveža riba. </desc>
+  </programme>
+  <programme start="20261214163600 +0000" stop="20261214164500 +0000" channel="RTS1.ba">
+    <title>Bez komentara</title>
+    <desc>Bez komentara</desc>
+  </programme>
+  <programme start="20261214164500 +0000" stop="20261214172400 +0000" channel="RTS1.ba">
+    <title>Beogradska hronika</title>
+    <desc>Beogradska hronika i dalje je uvek na strani građana, sada uz trio voditeljki koji donosi novu energiju u studio. Uz Slađanu Tomašević, gledaoce će kroz najvažnije gradske teme voditi i Sanja Belović i Vesna Novaković. Reporteri su na licu mesta, prate aktuelne teme i važne događaje, a na pitanja građana odgovaraju oni koji imaju prave odgovore. Očekuju vas ekskluzivni gosti, korisne informacije i reportaže o običnim ljudima _ herojima naše svakodnevice. Beogradska hronika, radnim danima od 17.40 na Prvom programu RTS.</desc>
+  </programme>
+  <programme start="20261214172400 +0000" stop="20261214180000 +0000" channel="RTS1.ba">
+    <title>Oko</title>
+    <desc>Najaktuelnije političke, spoljnopolitičke, ekonomske i društvene teme. Najzanimljivije priče o kulturi, najatraktivnije reportaže.</desc>
+  </programme>
+  <programme start="20261214180000 +0000" stop="20261214182300 +0000" channel="RTS1.ba">
+    <title>Slagalica</title>
+    <desc>TV Slagalica je kviz sa najdužom tradicijom na Balkanu i jedna od najgledanijih televizijskih emisija u Srbiji.</desc>
+  </programme>
+  <programme start="20261214182300 +0000" stop="20261214183000 +0000" channel="RTS1.ba">
+    <title>Vreme</title>
+    <desc>Pratite informacije o najnovijim vremenskim uslovima i prognozu za određeno područje grada, države, kontinenta ili celog sveta za narednih nekoliko dana.</desc>
+  </programme>
+  <programme start="20261214183000 +0000" stop="20261214190500 +0000" channel="RTS1.ba">
+    <title>Dnevnik 2</title>
+    <desc>Centralna informativna emisija Radio-televizije Srbije, Dnevnik 2, svakog dana u 19.30 časova donosi najvažnije i najaktuelnije vesti iz zemlje i sveta. Kroz objektivne izveštaje, analize i uključenja sa terena, prepoznatljiv voditeljski tim gledaocima pruža kompletan pregled političkih, ekonomskih i društvenih događaja dana. Kao najgledaniji informativni program sa višedecenijskom tradicijom, Dnevnik 2 ostaje ključni izvor proverenih informacija i prvi izbor miliona građana širom Srbije.</desc>
+  </programme>
+  <programme start="20261214190500 +0000" stop="20261214195200 +0000" channel="RTS1.ba">
+    <title>Radio Mileva</title>
+    <desc>Na Ljubinkin rođendan Rankeova bira upravnika. Iako je Stevan uveren da će pobediti, dobija potpuno neočekivanog takmaca _ Mocu. Coka prolazi kroz ozbiljnu dramu nakon najezde negativnih i uvredljivih komentara na račun njenog pevanja na internetu. Ali, tu je komšiluk da joj pruži podršku i pomoć.</desc>
+  </programme>
+  <programme start="20261214195200 +0000" stop="20261214204800 +0000" channel="RTS1.ba">
+    <title>Potera</title>
+    <desc>Istorija, jezici, elektrotehnika i pravo ove večeri igraju za isti tim. Nastavnik istorije Miladin Jeremić dobro zna koliko jedan potez može da promeni tok događaja, dok student anglistike i barmen Aleksa Mladenović u Poteru stiže sa prilično neobičnom kombinacijom znanja i veština. Inženjer elektrotehnike Dušan Blažić osloniće se na tehničku logiku, a apsolvent Pravnog fakulteta Ivan Kesić proveriti koliko je spreman za ispit koji ne liči ni na jedan fakultetski.</desc>
+  </programme>
+  <programme start="20261214204800 +0000" stop="20261214213900 +0000" channel="RTS1.ba">
+    <title>Fantastična planeta</title>
+    <desc>U novoj epizodi Fantastične Planete Vladimir Banić istražuje zašto je u Šri Lanki festival u kojem vernici vise sa kuka jedan od najpopularnijih u toj zemlji. Zašto su u Etiopiji deca kojoj prvo izrastu gornji zubi nepoželjna u plemenu toliko, da zbog toga gube život. I zašto u Ugandi kraljevi koji dugi nisu živi i dalje imaju sluge i supruge.</desc>
+  </programme>
+  <programme start="20261214213900 +0000" stop="20261214220000 +0000" channel="RTS1.ba">
+    <title>Dnevnik 3</title>
+    <desc>Budite u toku sa najvažnijim i najaktuelnijim vestima iz naše zemlje i sveta uz informativni program Radio-televizije Srbije.</desc>
+  </programme>
+  <programme start="20261214220000 +0000" stop="20261215000800 +0000" channel="RTS1.ba">
+    <title>Najbogatija žena na svetu</title>
+    <desc>Milijarderka želi da pokloni milione evra mladom gej umetniku sa kojim je bliska. Njena ćerka podnosi prijavu zbog zloupotrebe ranjive osobe, što u javnosti izaziva veliki skandal.</desc>
+  </programme>
+  <programme start="20261215000800 +0000" stop="20261215010400 +0000" channel="RTS1.ba">
+    <title>Lusi Vorsli istražuje</title>
+    <desc>Istorijsko-dokumentarni serijal u kom Lusi Vorsli istražuje neke od najvećih i još uvek nerazjašnjenih misterija britanske istorije. Od uzroka ludila kralja Džordža III i uzroka crne kuge, preko zlodela Džeka Trboseka, Krvave Meri, pa sve do Bostonskog masakra, Lusi ponovo otvara zaboravljenu dokumentaciju i uz pomoć savremenijih metoda istraživanja, baca potpuno novo svetlo na stare misterije.</desc>
+  </programme>
+  <programme start="20261215010400 +0000" stop="20261215013800 +0000" channel="RTS1.ba">
+    <title>Dnevnik 2</title>
+    <desc>Centralna informativna emisija Radio-televizije Srbije, Dnevnik 2, svakog dana u 19.30 časova donosi najvažnije i najaktuelnije vesti iz zemlje i sveta. Kroz objektivne izveštaje, analize i uključenja sa terena, prepoznatljiv voditeljski tim gledaocima pruža kompletan pregled političkih, ekonomskih i društvenih događaja dana. Kao najgledaniji informativni program sa višedecenijskom tradicijom, Dnevnik 2 ostaje ključni izvor proverenih informacija i prvi izbor miliona građana širom Srbije.</desc>
+  </programme>
+  <programme start="20261215013800 +0000" stop="20261215022200 +0000" channel="RTS1.ba">
+    <title>Fantastična planeta</title>
+    <desc>Autor emisije Vladimir Banić vodiće nas kroz 18 novih epizoda _ od Kostarike i Paname, preko Afrike i Azije, do Islanda i Irske. Kuda idu veliki grbavi kitovi, a kuda ajkule i da li leopardi napadaju ljude saznaćemo u novim epizodama ovog putopisnog serijala. Vladimir Banić, čovek koji je do sada obišao većinu mesta na planeti, otkrio je da posle prve sezone nije bio siguran da će uspeti da nastavi istim tempom, jer cela ekipa godišnje provede oko 120 dana na snimanjima, uz dodatne dane putovanja, što ukupno može da dostigne oko 140 dana. U novoj sezoni prešli smo gotovo 100.000 kilometara, koristeći gotovo sva moguća prevozna sredstva _ od aviona i helikoptera do vozova i čamaca, rekao je Banić i dodao da je u prvoj i drugoj sezoni pokušao da izračuna koliko su kilometara prešli za potrebe snimanja, ali da je od toga digao ruke. Posle prve sezone sam rekao: Ovo je samoubistvo, tempo je užasno jak. Međutim, kako je dobro prošlo posle emitovanja i kakve su reakcije bile kod gledalaca i kolega, i, naravno, kuće u kojoj radim, dogovorili smo se da radimo drugu sezonu. Onda je nekako treća prirodno došla, pa i četvrta. I evo, sad ja nekako ne znam drugačije, zaključio je Banić. Istakao je da je ekipa ovoga puta snimila odlične priče u Africi, u kojoj su imali priliku da se susretnu sa plemenima koja kriju dobre priče i neverovatne običaje.</desc>
+  </programme>
+  <programme start="20261215022200 +0000" stop="20261215031600 +0000" channel="RTS1.ba">
+    <title>Kuhinja moga kraja</title>
+    <desc>Sedam vrsnih domaćica i uspešnih dama iz različitih krajeva Srbije spremaju najbolje specijalitete, ugošćavaju jedna drugu, razmenjuju recepte i kroz druženje i zanimljive priče upoznaju nova mesta u Srbiji.</desc>
+  </programme>
+  <programme start="20261215031600 +0000" stop="20261215034400 +0000" channel="RTS1.ba">
+    <title>Lov i ribolov</title>
+    <desc>Ekipa emisije Lov i ribolov u cilju popularizacije lova i ribolova obilazi svet. Snimamo atraktivne destinacije, prirodne lepote zemljine kugle, jedinstvene kulture pojedinih naroda koji žive u najudaljenijim krajevima sveta kao što su Sibir, Afrika, Mongolija, Skandinavija.</desc>
+  </programme>
+  <programme start="20261215034400 +0000" stop="20261215040000 +0000" channel="RTS1.ba">
+    <title>Gastronomad</title>
+    <desc>Priča jednog gastronomada započinje prelaskom granica za koji nisu potrebni ni pasoš, ni vize, kao ni mnogo novca. Priča o putovanju bez granica počela je pre 13 godina. U čast svih gastronomada, onih iza kamera i ispred, u čast svake namirnice koja ovaj život čini bogatim kakav jeste, u čast svih priča za stolom i gde god ima dobar zalogaj, krećemo sa Nikolom Vučkovićem na novo putovanje. Njegove uspomene oplemenjuju bojom, ukusom, mirisom, i zavodljivim šarmom kojim tka čarobni ćilim gastronomije. Nikola je jedan od najtalentovanijih kuvara Srbije. Na životno i gastronomsko putovanje krenuo je rano, kao student Visoke hotelijerske škole, iz daleke Aljaske. Zbog raznovrsnog divljeg sveta i čarobne prirode bio je spreman za avanturu zvanu kuhinja najsevernije drzave Amerike. U hotelu Meriot proglašen je za radnika meseca, a znanje je dopunjavao i u malom ribljem restoranu, u koji su svakog jutra stizale kraljevske krabe, gambori i sveža riba. </desc>
+  </programme>
+  <programme start="20261215040000 +0000" stop="20261215044300 +0000" channel="RTS1.ba">
+    <title>Radio Mileva</title>
+    <desc>Na Ljubinkin rođendan Rankeova bira upravnika. Iako je Stevan uveren da će pobediti, dobija potpuno neočekivanog takmaca _ Mocu. Coka prolazi kroz ozbiljnu dramu nakon najezde negativnih i uvredljivih komentara na račun njenog pevanja na internetu. Ali, tu je komšiluk da joj pruži podršku i pomoć.</desc>
+  </programme>
+  <programme start="20261215044300 +0000" stop="20261215045500 +0000" channel="RTS1.ba">
+    <title>Verski kalendar</title>
+    <desc>Desetominutna emisija Verski kalendar emituje se svakodnevno. Na moderan način, vizuelnim i narativnim prikazivanjem svetih ljudi i događaja koje Crkve i verske zajednice u Srbiji proslavljaju, prikazuje njihova verska učenja, duhovnu i materijalnu kulturu i moralna načela koja neguju.</desc>
+  </programme>
+  <programme start="20261215045500 +0000" stop="20261215070000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
+  <programme start="20261215070000 +0000" stop="20261215073000 +0000" channel="RTS1.ba">
+    <title>Jutarnji dnevnik</title>
+    <desc>Vesti iz zemlje i sveta u okviru jutarnjeg programa RTS produkcije.</desc>
+  </programme>
+  <programme start="20261215073000 +0000" stop="20261215093000 +0000" channel="RTS1.ba">
+    <title>Jutarnji program</title>
+    <desc>Već 25 godina, Jutarnji program Radio-televizije Srbije je jedna od najgledanijih emisija na svim programima sa nacionalnom frekvencijom. Danas, uz prvu jutarnju emisiju, ustaje u proseku tri miliona televizijskih gledalaca.</desc>
+  </programme>
 </tv>
