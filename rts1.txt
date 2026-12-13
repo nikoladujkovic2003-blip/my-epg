@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<tv generator-info-name="Custom EPG" generator-info-url="https://github.com/nikoladujkovic2003-blip/my-epg">
+  <channel id="RTS1.ba">
+    <display-name>RTS 1.ba</display-name>
+    <icon src="https://raw.githubusercontent.com/nikoladujkovic2003-blip/my-epg/main/rts%201.png"/>
+  </channel>
+</tv>
