@@ -1,4 +1,4 @@
-name: Update RTS 1 EPG Daily
+name: Update Regional EPG Daily
 
 on:
   schedule:
@@ -15,60 +15,113 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build rts1.xml with logo and schedule
+      - name: Build regional.xml with logos and schedules
         run: |
           python3 - <<'EOF'
           import gzip
+          import urllib.parse
           import urllib.request
           import xml.etree.ElementTree as ET
 
-          url = "https://www.open-epg.com/files/bosnia.xml.gz"
-          target_id = "RTS1.ba"
-          logo_url = "https://raw.githubusercontent.com/nikoladujkovic2003-blip/my-epg/main/rts%201.png"
+          SOURCES = {
+              "bosnia": "https://www.open-epg.com/files/bosnia.xml.gz",
+              "serbia": "https://www.open-epg.com/files/serbia.xml.gz",
+              "croatia": "https://www.open-epg.com/files/croatia.xml.gz",
+          }
 
-          req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-          with urllib.request.urlopen(req, timeout=60) as resp:
-              raw_bytes = resp.read()
+          BASE_LOGO_URL = "https://raw.githubusercontent.com/nikoladujkovic2003-blip/my-epg/main/"
 
-          if raw_bytes[:2] == b"\x1f\x8b":
-              raw_xml = gzip.decompress(raw_bytes)
-          else:
-              raw_xml = raw_bytes
+          # (out_id, display_name, logo_filename, source_key, source_lookup_ids)
+          CHANNELS = [
+              ("BHT1.ba", "BHT 1.ba", "bht 1.png", "bosnia", ["BHT1.ba", "BHT 1.ba"]),
+              ("RTRS.ba", "RTRS.ba", "rtrs.png", "bosnia", ["RTRS:ba", "RTRS.ba"]),
+              ("FTV.ba", "FTV.ba", "ftv.png", "bosnia", ["FTV.ba"]),
+              ("BN.ba", "BN.ba", "bn tv.png", "bosnia", ["BN.ba"]),
+              ("NovaBH.ba", "NovaBH.ba", "nova bh.png", "bosnia", ["NovaBH.ba"]),
+              ("N1HD.ba", "N1HD.ba", "n1 bh.png", "bosnia", ["N1HD.ba"]),
+              ("PinkBH.hr", "PinkBH.hr", "pink bh.png", "croatia", ["PinkBH.hr"]),
+              ("K3.rs", "K3.rs", "k3.png", "serbia", ["K3.rs"]),
+              ("BN2.ba", "BN2.ba", "bn 2.png", "bosnia", ["BN2.ba"]),
+              ("BNMusic.ba", "BNMusic.ba", "bn music.png", "bosnia", ["BNMusic.ba"]),
+              ("NovaM.rs", "NovaM.rs", "nova m.png", "serbia", ["NovaM.rs"]),
+              ("N1.hr", "N1.hr", "n1 hr.png", "croatia", ["N1.hr"]),
+              ("RTS1.ba", "RTS1.ba", "rts 1.png", "bosnia", ["RTS1.ba"]),
+              ("RTS2.ba", "RTS2.ba", "rts 2.png", "bosnia", ["RTS2.ba"]),
+              ("RTS3.ba", "RTS3.ba", "rts 3.png", "bosnia", ["RTS3.ba"]),
+              ("RTSSvet.ba", "RTSSvet.ba", "rts svet.png", "bosnia", ["RTSSvet.ba"]),
+              ("RTSZivot.ba", "RTSZivot.ba", "rts zivot.png", "bosnia", ["RTSZivot.ba"]),
+              ("RTSDrama.ba", "RTSDrama.ba", "rts drama.png", "bosnia", ["RTSDrama.ba"]),
+              ("RTSNauka.ba", "RTSNauka.ba", "rts nauka.png", "bosnia", ["RTSNauka.ba"]),
+              ("Pink.hr", "Pink.hr", "pink.png", "croatia", ["Pink.hr"]),
+              ("IzvornaTV.ba", "IzvornaTV.ba", "izvorna tv.png", "bosnia", ["IzvornaTV.ba"]),
+              ("PinkPlus.hr", "PinkPlus.hr", "pink plus.png", "croatia", ["PinkPlus.hr"]),
+              ("NovaS.ba", "NovaS.ba", "nova s.png", "bosnia", ["NovaS.ba"]),
+              ("N1SRB.ba", "N1SRB.ba", "n1 srb.png", "bosnia", ["N1SRB.ba"]),
+              ("InformerTV.ba", "InformerTV.ba", "informer tv.png", "bosnia", ["InformerTV.ba"]),
+              ("InsajderTV.ba", "InsajderTV.ba", "insajder tv.png", "bosnia", ["InsajderTV.ba"]),
+              ("K1.ba", "K1.ba", "k1.png", "bosnia", ["K1.ba"]),
+              ("KurirTV.ba", "KurirTV.ba", "kurir.png", "bosnia", ["KurirTV.ba"]),
+              ("Tanjug.ba", "Tanjug.ba", "tanjug.png", "bosnia", ["Tanjug.ba"]),
+              ("Prva.ba", "Prva.ba", "prva.png", "bosnia", ["Prva.ba"]),
+              ("PrvaPlus.rs", "PrvaPlus.rs", "prva plus.png", "serbia", ["PrvaPlus.rs"]),
+              ("PrvaMax.rs", "PrvaMax.rs", "prva max.png", "serbia", ["PrvaMax.rs"]),
+              ("PrvaFiles.rs", "PrvaFiles.rs", "prva files.png", "serbia", ["PrvaFiles.rs"]),
+              ("PrvaKick.rs", "PrvaKick.rs", "prva kick.png", "serbia", ["PrvaKick.rs"]),
+              ("PrvaLife.rs", "PrvaLife.rs", "prva life.png", "serbia", ["PrvaLife.rs"]),
+              ("PrvaWorld.rs", "PrvaWorld.rs", "prva world.png", "serbia", ["PrvaWorld.rs"]),
+              ("HappyTV.rs", "HappyTV.rs", "happy.png", "serbia", ["HappyTV.rs"]),
+              ("RedTV.ba", "RedTV.ba", "red tv.png", "bosnia", ["RedTV.ba"]),
+              ("Vesti.ba", "Vesti.ba", "vesti.png", "bosnia", ["Vesti.ba"]),
+              ("NovaWorld.hr", "NovaWorld.hr", "nova world.png", "croatia", ["NovaWorld.hr"]),
+          ]
 
-          root = ET.fromstring(raw_xml)
+          def fetch_xml_root(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=90) as resp:
+                  data = resp.read()
+              if data[:2] == b"\x1f\x8b":
+                  data = gzip.decompress(data)
+              return ET.fromstring(data)
 
-          matched_ids = set()
-          for ch in root.findall("channel"):
-              cid = ch.attrib.get("id", "")
-              names = [dn.text.strip().lower() for dn in ch.findall("display-name") if dn.text]
-              if cid.lower() in ("rts1.ba", "rts1.rs", "rts 1") or any(n in ("rts 1", "rts1", "rts 1.ba", "rts 1 hd") for n in names):
-                  matched_ids.add(cid)
+          roots = {}
+          for key, url in SOURCES.items():
+              try:
+                  roots[key] = fetch_xml_root(url)
+              except Exception as e:
+                  print(f"Warning: failed to fetch {key} ({url}): {e}")
+                  roots[key] = None
 
-          if not matched_ids:
-              matched_ids.add("RTS1.ba")
+          out_tv = ET.Element("tv", {"generator-info-name": "Regional EPG Daily Merger"})
 
-          out_tv = ET.Element("tv", {"generator-info-name": "RTS1 Daily Merger"})
+          for out_id, disp_name, logo_file, src_key, lookup_ids in CHANNELS:
+              encoded_logo = urllib.parse.quote(logo_file)
+              logo_url = f"{BASE_LOGO_URL}{encoded_logo}"
 
-          ch = ET.SubElement(out_tv, "channel", {"id": target_id})
-          ET.SubElement(ch, "display-name").text = "RTS 1.ba"
-          ET.SubElement(ch, "icon", {"src": logo_url})
+              ch_elem = ET.SubElement(out_tv, "channel", {"id": out_id})
+              ET.SubElement(ch_elem, "display-name").text = disp_name
+              ET.SubElement(ch_elem, "icon", {"src": logo_url})
 
-          for prog in root.findall("programme"):
-              if prog.attrib.get("channel") in matched_ids:
-                  prog.set("channel", target_id)
-                  out_tv.append(prog)
+              root = roots.get(src_key)
+              if root is not None:
+                  lookup_set = {x.lower() for x in lookup_ids}
+                  for prog in root.findall("programme"):
+                      p_ch = (prog.attrib.get("channel") or "").lower()
+                      if p_ch in lookup_set:
+                          prog_copy = ET.fromstring(ET.tostring(prog, encoding="utf-8"))
+                          prog_copy.set("channel", out_id)
+                          out_tv.append(prog_copy)
 
           tree = ET.ElementTree(out_tv)
           ET.indent(tree, space="  ")
-          tree.write("rts1.xml", encoding="utf-8", xml_declaration=True)
+          tree.write("regional.xml", encoding="utf-8", xml_declaration=True)
           EOF
 
-      - name: Commit and push rts1.xml
+      - name: Commit and push regional.xml
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rts1.xml
+          git add regional.xml
           if ! git diff --staged --quiet; then
-            git commit -m "Update rts1.xml schedule"
+            git commit -m "Update regional.xml schedules and logos"
             git push
           fi
